@@ -44,3 +44,7 @@ Konfigurointiohjelma tarjoaa mahdollisuuden kokonaan uuden AD-järjestelmän luo
 ![Käyttöönottovaihtoehdot](https://github.com/samuelnieminen/ActiveDirectorySetup/blob/main/docs/pictures/Deployment%20choices.png)
 
 _Ensin valitaan ollaanko lisäämässä palvelinta olemassa olevaan järjestelmään vai luodaanko uusi järjestelmä (forest) (1). Jos täydennetään olemassa olevaa järjestelmää annetaan toimialueen tai metsän nimi (2) sekä käyttäjätunnus, jolla on oikeudet lisäämiseen (3)._
+
+Kun luodaan kokonaisuudessaan uusi järjestelmä, luodaan hakemistopuiden **metsä (forest)**. Hakemistopuut koostuvat **toimialueista (domain)**. Suurella yrityksellä saattaa olla useita toimialueita. Esim. firma.com on metsä, jossa on torimialueena emea.firma.com, apac.firma.com ja natam.firma.com. Tarvittaessa toimialue voidaan myös muodostaa pienemmistä osista, esim. finland.emea.firma.com. Pienissä ja keskisuurissa yrityksissä toimialue ja metsä ovat samoja.
+
+
