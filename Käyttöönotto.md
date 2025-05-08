@@ -24,3 +24,7 @@ ActiveDirectory-rooli lisätään koneen nimi- ja IP-asetusmuutosten jälkeen. R
 ![AD-roolin valinta](https://github.com/samuelnieminen/ActiveDirectorySetup/blob/main/docs/pictures/ad%20role.png)
 
 Kun rooli on valittu, ohjelma avaa automaattisesti ikkunan, jossa on listattu AD:n hallintaan liittyvät työkalut, jotka asennetaan samalla. Muita ominaisuuksia ei valita näiden lisäksi.
+
+Kun rooli ja siihen liittyvät ominaisuudet on valittu, on mahdollista tallentaa tehdyt valinnat tulevaisuuden automaattiasennuksia varten:
+
+![Asetusten tallentaminen ja automaattinen uudelleenkäynnistys](https://github.com/samuelnieminen/ActiveDirectorySetup/blob/main/docs/pictures/role%20settings.png)
