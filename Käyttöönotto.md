@@ -19,6 +19,8 @@ Seuraavassa kuvassa on päivitetyt asetukset, jotka toimivat luokan A253 Hyper-V
 ![Hyper-V-ympäristön vaatimat asetusmuutokset](https://github.com/samuelnieminen/ActiveDirectorySetup/blob/main/docs/pictures/correct%20settings.png)
 
 ## Hakemistopalvelinroolin lisäys
-ActiveDirectory-rooli lisätään koneen nimi ja IP-asetusmuutosten jälkeen. Roolin lisäksi ei valita muita rooleja tai ominaisuuksia, joita ohjelma ei valitse automaattisesti. AD-roolin lisäyksen jälkeen voi valita asennettavaksi useampia rooleja samalla kertaa.
+ActiveDirectory-rooli lisätään koneen nimi- ja IP-asetusmuutosten jälkeen. Roolin lisäksi ei valita muita rooleja tai ominaisuuksia, joita ohjelma ei valitse automaattisesti. AD-roolin lisäyksen jälkeen voi valita asennettavaksi useampia rooleja samalla kertaa.
 
 ![AD-roolin valinta](https://github.com/samuelnieminen/ActiveDirectorySetup/blob/main/docs/pictures/ad%20role.png)
+
+Kun rooli on valittu, ohjelma avaa automaattisesti ikkunan, jossa on listattu AD:n hallintaan liittyvät työkalut, jotka asennetaan samalla. Muita ominaisuuksia ei valita näiden lisäksi.
