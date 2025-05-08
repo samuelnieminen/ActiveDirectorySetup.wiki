@@ -42,3 +42,5 @@ _Ohjelman voi käynnistää roolien lisäys-dialogista (1) tai jos se on jo sulj
 Konfigurointiohjelma tarjoaa mahdollisuuden kokonaan uuden AD-järjestelmän luomiseen tai uuden hakemistopalvelimen lisäämiseen olemassa olevaan järjestelmään.
 
 ![Käyttöönottovaihtoehdot](https://github.com/samuelnieminen/ActiveDirectorySetup/blob/main/docs/pictures/Deployment%20choices.png)
+
+_Ensin valitaan ollaanko lisäämässä palvelinta olemassa olevaan järjestelmään vai luodaanko uusi järjestelmä (forest) (1). Jos täydennetään olemassa olevaa järjestelmää annetaan toimialueen tai metsän nimi sekä käyttäjätunnus, jolla on oikeudet lisäämiseen._
