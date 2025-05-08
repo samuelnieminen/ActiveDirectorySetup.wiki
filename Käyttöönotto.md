@@ -28,3 +28,5 @@ Kun rooli on valittu, ohjelma avaa automaattisesti ikkunan, jossa on listattu AD
 Kun rooli ja siihen liittyvät ominaisuudet on valittu, on mahdollista tallentaa tehdyt valinnat tulevaisuuden automaattiasennuksia varten:
 
 ![Asetusten tallentaminen ja automaattinen uudelleenkäynnistys](https://github.com/samuelnieminen/ActiveDirectorySetup/blob/main/docs/pictures/role%20settings.png)
+
+_Palvelin voidaan käynnistää automaattisesti uudelleen roolin lisäyksen jälkeen (1). Tehdyt astukset saadaan tallennettua XML-muodossa (2)._
