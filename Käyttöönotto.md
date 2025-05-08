@@ -51,6 +51,8 @@ Kun luodaan kokonaisuudessaan uusi järjestelmä, luodaan hakemistopuiden **mets
 
 _Kuvassa luodaan uusi metsä ja samalla toimialue. `firma.intra`. Toimialuepääte `intra` on tarkoitettu ainoastaan organisaatiooiden sisäiseen liikenteeseen._
 
+Kun luodaan ensimmäinen hakemistopalvelin, samalla asennetaan DNS-palvelin ja koenesta tulee metsää hallitseva hakemistopalvelin **Global Catalog Server (GC)**.
+
 
 
 
