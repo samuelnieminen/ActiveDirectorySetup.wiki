@@ -13,3 +13,8 @@ Ensimmäisessä vaiheessa vaihdetaan tietokoneen nimi ja IP-osoite:
 ![Tietokoneen asetukset Server Manager-ohjelmassa](https://github.com/samuelnieminen/ActiveDirectorySetup/blob/main/docs/pictures/computer%20settings.png)
 
 _Tietokoneen nimi (1) ja IP-osoite (2) sekä aikavyöhyke (3) on muutettava ennen AD-roolin lisäystä. Tarvittaessa muutetaan sallittujen selainsivujen asetusta (4) ja etäkäyttöasetuksia (5)_
+
+Seuraavassa kuvassa on päivitetyt asetukset, jotka toimivat luokan A253 Hyper-V-ympäristössä:
+
+![Hyper-V-ympäristön vaatimat asetusmuutokset](https://github.com/samuelnieminen/ActiveDirectorySetup/blob/main/docs/pictures/correct%20settings.png)
+
