@@ -47,4 +47,10 @@ _Ensin valitaan ollaanko lisäämässä palvelinta olemassa olevaan järjestelm�
 
 Kun luodaan kokonaisuudessaan uusi järjestelmä, luodaan hakemistopuiden **metsä (forest)**. Hakemistopuut koostuvat **toimialueista (domain)**. Suurella yrityksellä saattaa olla useita toimialueita. Esim. firma.com on metsä, jossa on torimialueena emea.firma.com, apac.firma.com ja natam.firma.com. Tarvittaessa toimialue voidaan myös muodostaa pienemmistä osista, esim. finland.emea.firma.com. Pienissä ja keskisuurissa yrityksissä toimialue ja metsä ovat samoja.
 
+![Uuden metsän luominen](https://github.com/samuelnieminen/ActiveDirectorySetup/blob/main/docs/pictures/new%20forest.png)
+
+_Kuvassa luodaan uusi metsä ja samalla toimialue. `firma.intra`. Toimialuepääte `intra` on tarkoitettu ainoastaan organisaatiooiden sisäiseen liikenteeseen._
+
+
+
 
