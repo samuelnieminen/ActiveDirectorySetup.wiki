@@ -34,3 +34,10 @@ _Palvelin voidaan käynnistää automaattisesti uudelleen roolin lisäyksen jäl
 
 # Hakemistonpalvelun asetukset
 Roolin lisäyksen jälkeen käynnistetään palvelun konfigurointi-ohjelma
+
+![Hakemistopalvelun konfigurointivaihtoehdot](https://github.com/samuelnieminen/ActiveDirectorySetup/blob/main/docs/pictures/promote%20to%20domain%20controller.png)
+
+_Ohjelman voi käynnistää roolien lisäys-dialogista (1) tai jos se on jo suljettu, ilmoituksista (2)._
+
+Konfigurointiohjelma tarjoaa mahdollisuuden kokonaan uuden AD-järjestelmän luomiseen tai uuden hakemistopalvelimen lisäämiseen olemassa olevaan järjestelmään.
+
