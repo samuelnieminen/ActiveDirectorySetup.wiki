@@ -43,4 +43,4 @@ Konfigurointiohjelma tarjoaa mahdollisuuden kokonaan uuden AD-järjestelmän luo
 
 ![Käyttöönottovaihtoehdot](https://github.com/samuelnieminen/ActiveDirectorySetup/blob/main/docs/pictures/Deployment%20choices.png)
 
-_Ensin valitaan ollaanko lisäämässä palvelinta olemassa olevaan järjestelmään vai luodaanko uusi järjestelmä (forest) (1). Jos täydennetään olemassa olevaa järjestelmää annetaan toimialueen tai metsän nimi sekä käyttäjätunnus, jolla on oikeudet lisäämiseen._
+_Ensin valitaan ollaanko lisäämässä palvelinta olemassa olevaan järjestelmään vai luodaanko uusi järjestelmä (forest) (1). Jos täydennetään olemassa olevaa järjestelmää annetaan toimialueen tai metsän nimi (2) sekä käyttäjätunnus (3), jolla on oikeudet lisäämiseen._
