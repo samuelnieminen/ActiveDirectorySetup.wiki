@@ -61,6 +61,10 @@ Koska toimialueen ja metsän verkkotyyppi on `intra`, sitä ei löydy internetin
 
 ![DNS-delegointivaroitus](https://github.com/samuelnieminen/ActiveDirectorySetup/blob/main/docs/pictures/dns%20delegation%20warning.png)
 
+Tehdyt asetukset kannattaa tallentaa, jolloin uudelleenasennus voidaan suorittaa Powershell-scriptin avulla:
 
+![Asetusten tallentaminen skriptinä](https://github.com/samuelnieminen/ActiveDirectorySetup/blob/main/docs/pictures/deployment%20script.png)
+
+Skripti tallentuu väliaikaistiedostona, jonka nimi pitää muuttaa ja tallentaa se järkevään paikkaan.
 
 
