@@ -53,6 +53,9 @@ _Kuvassa luodaan uusi metsä ja samalla toimialue. `firma.intra`. Toimialuepää
 
 Kun luodaan ensimmäinen hakemistopalvelin, samalla asennetaan DNS-palvelin ja koenesta tulee metsää hallitseva hakemistopalvelin **Global Catalog Server (GC)**.
 
+![Metsän hallintapalvelimen asetukset](https://github.com/samuelnieminen/ActiveDirectorySetup/blob/main/docs/pictures/forest%20settings.png)
+
+_Asetuksissa määritellään kuinka vanhoja Windows Server-versioita voi käyttää metsässä tai toimialueessa (1), asennetaanko DNS-palvelin (2) ja mikä on  hakemistopalvelimen tietojen palautussalasana (3). Termi ROOC viittaa palvelimeen, jossa on tarvittavat tiedot, mutta jonka tietoja ei voi suoraan päivittää, vaan se saa tietonsa toiselta palvelimelta._
 
 
 
