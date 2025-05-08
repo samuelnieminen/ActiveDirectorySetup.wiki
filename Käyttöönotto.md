@@ -30,3 +30,7 @@ Kun rooli ja siihen liittyvät ominaisuudet on valittu, on mahdollista tallentaa
 ![Asetusten tallentaminen ja automaattinen uudelleenkäynnistys](https://github.com/samuelnieminen/ActiveDirectorySetup/blob/main/docs/pictures/role%20settings.png)
 
 _Palvelin voidaan käynnistää automaattisesti uudelleen roolin lisäyksen jälkeen (1). Tehdyt astukset saadaan tallennettua XML-muodossa (2)._
+
+
+# Hakemistonpalvelun asetukset
+Roolin lisäyksen jälkeen käynnistetään palvelun konfigurointi-ohjelma
